@@ -13,7 +13,10 @@
     "cors": "^2.8.5",
     "express": "^4.18.2",
     "sequelize": "^6.32.1",
-    "tedious": "^16.4.0",
-    "uuid": "^9.0.0"
+    "tedious": "^20.6.0",
+    "uuid": "^11.1.1"
+  },
+  "overrides": {
+    "uuid": "$uuid"
   }
 }
